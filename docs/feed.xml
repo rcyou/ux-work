@@ -3,11 +3,11 @@
 <rss version="2.0"
     xmlns:atom="http://www.w3.org/2005/Atom"
     xmlns:dc="http://purl.org/dc/elements/1.1/"
-    xml:base="https://ux.ryancyoung.com/">
+    xml:base="https://ryancyoung.com/">
   <channel>
     <title>Ryan Young's blog about UX, leadership, and life</title>
-    <link>https://ux.ryancyoung.com/</link>
-    <atom:link href="https://ux.ryancyoung.com/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://ryancyoung.com/</link>
+    <atom:link href="https://ryancyoung.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Occasional updates about what I am working on, reading, and thinking about.</description>
     <language>en</language>
     
@@ -16,9 +16,9 @@
         <pubDate>Sat, 25 Apr 2026 19:00:00 CDT</pubDate>
         <title>To my unofficial mentors: Thank you!</title>
         <description>Lightly touching on the importance of networks, luck, and thanking the people who have helped propel me forward in my career.</description>
-        <link>https://ux.ryancyoung.com/posts/thank-you-mentors/</link>
+        <link>https://ryancyoung.com/posts/thank-you-mentors/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/thank-you-mentors/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/thank-you-mentors/</guid>
     </item>
     
     
@@ -26,9 +26,9 @@
         <pubDate>Sat, 18 Apr 2026 19:00:00 CDT</pubDate>
         <title>The AI prompt problem is actually a people problem</title>
         <description>AI can't read your mind. Neither can people. So why do we expect more from a chat tool than we do from each other?</description>
-        <link>https://ux.ryancyoung.com/posts/ai-prompt-people-problems/</link>
+        <link>https://ryancyoung.com/posts/ai-prompt-people-problems/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/ai-prompt-people-problems/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/ai-prompt-people-problems/</guid>
     </item>
     
     
@@ -36,9 +36,9 @@
         <pubDate>Sat, 11 Apr 2026 19:00:00 CDT</pubDate>
         <title>Why is a design leader doing sales?</title>
         <description>Growing a design team means learning to sell. Here's why, and why sales isn't a dirty word.</description>
-        <link>https://ux.ryancyoung.com/posts/designers-doing-sales/</link>
+        <link>https://ryancyoung.com/posts/designers-doing-sales/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/designers-doing-sales/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/designers-doing-sales/</guid>
     </item>
     
     
@@ -46,9 +46,9 @@
         <pubDate>Sat, 04 Apr 2026 19:00:00 CDT</pubDate>
         <title>From hating books to reading for a competitive edge</title>
         <description>I used to hate reading until I discovered that books aren’t just for homework, they have cheat codes for life.</description>
-        <link>https://ux.ryancyoung.com/posts/reading-competitive-edge/</link>
+        <link>https://ryancyoung.com/posts/reading-competitive-edge/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/reading-competitive-edge/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/reading-competitive-edge/</guid>
     </item>
     
     
@@ -56,9 +56,9 @@
         <pubDate>Sat, 28 Mar 2026 19:00:00 CDT</pubDate>
         <title>The Agile coin game and a twist that changes everything</title>
         <description>What a handful of seemingly random coins taught me about the difference between getting work done and delivering what actually matters.</description>
-        <link>https://ux.ryancyoung.com/posts/the-agile-coin-game-value-twist/</link>
+        <link>https://ryancyoung.com/posts/the-agile-coin-game-value-twist/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/the-agile-coin-game-value-twist/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/the-agile-coin-game-value-twist/</guid>
     </item>
     
     
@@ -66,9 +66,9 @@
         <pubDate>Sat, 21 Mar 2026 19:00:00 CDT</pubDate>
         <title>Delaying gratification or neglecting self-care?</title>
         <description>An honest take on fatigue, mental health days, and learning to put on your own oxygen mask even when you think being a leader means holding out.</description>
-        <link>https://ux.ryancyoung.com/posts/leadership-mental-health-day/</link>
+        <link>https://ryancyoung.com/posts/leadership-mental-health-day/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/leadership-mental-health-day/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/leadership-mental-health-day/</guid>
     </item>
     
     
@@ -76,9 +76,9 @@
         <pubDate>Sat, 14 Mar 2026 19:00:00 CDT</pubDate>
         <title>The UX Jolly Roger</title>
         <description>The origin story of the UX Jolly Roger, a symbol for frustrated UX practitioners who refuse to just polish screens and instead fight to solve real problems.</description>
-        <link>https://ux.ryancyoung.com/posts/ux-jolly-roger/</link>
+        <link>https://ryancyoung.com/posts/ux-jolly-roger/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/ux-jolly-roger/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/ux-jolly-roger/</guid>
     </item>
     
     
@@ -86,9 +86,9 @@
         <pubDate>Sat, 07 Mar 2026 18:00:00 CST</pubDate>
         <title>Lessons learned organizing a local tech event</title>
         <description>Organizing a local tech event is harder than it looks. Here’s what I ran into while planning World IA Day in Des Moines.</description>
-        <link>https://ux.ryancyoung.com/posts/lessons-organizing-local-tech-event/</link>
+        <link>https://ryancyoung.com/posts/lessons-organizing-local-tech-event/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/lessons-organizing-local-tech-event/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/lessons-organizing-local-tech-event/</guid>
     </item>
     
     
@@ -96,9 +96,9 @@
         <pubDate>Sat, 28 Feb 2026 18:00:00 CST</pubDate>
         <title>Anyone can copy yet few choose to create</title>
         <description>Copying is easy. Creating is hard. A practical perspective on product strategy, innovation, and why original thinking wins.</description>
-        <link>https://ux.ryancyoung.com/posts/copying-is-easy-creating-is-hard/</link>
+        <link>https://ryancyoung.com/posts/copying-is-easy-creating-is-hard/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/copying-is-easy-creating-is-hard/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/copying-is-easy-creating-is-hard/</guid>
     </item>
     
     
@@ -106,9 +106,9 @@
         <pubDate>Sat, 21 Feb 2026 18:00:00 CST</pubDate>
         <title>Not all experience is equal</title>
         <description>Work experience isn’t measured in years or titles but in repeated exposure, real decisions, and the patterns you learn to recognize over time.</description>
-        <link>https://ux.ryancyoung.com/posts/not-all-experience-is-equal/</link>
+        <link>https://ryancyoung.com/posts/not-all-experience-is-equal/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/not-all-experience-is-equal/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/not-all-experience-is-equal/</guid>
     </item>
     
     
@@ -116,9 +116,9 @@
         <pubDate>Sat, 14 Feb 2026 18:00:00 CST</pubDate>
         <title>Build products like an artist through thin slicing</title>
         <description>Thinking like an artist can improve product development through thin slicing, rapid testing, and early validation.</description>
-        <link>https://ux.ryancyoung.com/posts/build-products-like-an-artist/</link>
+        <link>https://ryancyoung.com/posts/build-products-like-an-artist/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/build-products-like-an-artist/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/build-products-like-an-artist/</guid>
     </item>
     
     
@@ -126,9 +126,9 @@
         <pubDate>Sat, 07 Feb 2026 18:00:00 CST</pubDate>
         <title>Death, taxes, and ads</title>
         <description>From newspapers to generative AI, every platform repeats the same cycle: free access, rapid growth, then ads.</description>
-        <link>https://ux.ryancyoung.com/posts/death-taxes-and-ads/</link>
+        <link>https://ryancyoung.com/posts/death-taxes-and-ads/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/death-taxes-and-ads/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/death-taxes-and-ads/</guid>
     </item>
     
     
@@ -136,9 +136,9 @@
         <pubDate>Sat, 31 Jan 2026 18:00:00 CST</pubDate>
         <title>How UX can guide retros for better team conversations</title>
         <description>People in UX are just as equipped to lead retrospectives that will surface hidden problems, strengthen collaboration, and drive teams to success.</description>
-        <link>https://ux.ryancyoung.com/posts/ux-retros-for-better-conversations/</link>
+        <link>https://ryancyoung.com/posts/ux-retros-for-better-conversations/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/ux-retros-for-better-conversations/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/ux-retros-for-better-conversations/</guid>
     </item>
     
     
@@ -146,9 +146,9 @@
         <pubDate>Sat, 24 Jan 2026 18:00:00 CST</pubDate>
         <title>Advice: Refining your UX portfolio and case studies</title>
         <description>Why most UX portfolios miss the point, and how to fix yours with clearer storytelling, better scannability, and stronger case studies.</description>
-        <link>https://ux.ryancyoung.com/posts/refining-ux-portfolios-and-case-studies/</link>
+        <link>https://ryancyoung.com/posts/refining-ux-portfolios-and-case-studies/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/refining-ux-portfolios-and-case-studies/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/refining-ux-portfolios-and-case-studies/</guid>
     </item>
     
     
@@ -156,9 +156,9 @@
         <pubDate>Sat, 17 Jan 2026 18:00:00 CST</pubDate>
         <title>Advice: Breaking into UX without experience</title>
         <description>What steps should someone take to move into a UX/UI role, especially when they’re early in their learning and lack professional experience?</description>
-        <link>https://ux.ryancyoung.com/posts/breaking-into-UX-without-experience/</link>
+        <link>https://ryancyoung.com/posts/breaking-into-UX-without-experience/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/breaking-into-UX-without-experience/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/breaking-into-UX-without-experience/</guid>
     </item>
     
     
@@ -166,9 +166,9 @@
         <pubDate>Sat, 10 Jan 2026 18:00:00 CST</pubDate>
         <title>Drawing your way through Agile</title>
         <description>Learning to draw, collecting advice, and realizing why Agile frameworks can’t replace practice or talent.</description>
-        <link>https://ux.ryancyoung.com/posts/drawing-through-agile/</link>
+        <link>https://ryancyoung.com/posts/drawing-through-agile/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/drawing-through-agile/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/drawing-through-agile/</guid>
     </item>
     
     
@@ -176,9 +176,9 @@
         <pubDate>Sat, 03 Jan 2026 18:00:00 CST</pubDate>
         <title>Momentum takes work</title>
         <description>Reframing momentum as discipline, not motivation, and explaining how planning makes progress sustainable.</description>
-        <link>https://ux.ryancyoung.com/posts/momentum-takes-work/</link>
+        <link>https://ryancyoung.com/posts/momentum-takes-work/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/momentum-takes-work/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/momentum-takes-work/</guid>
     </item>
     
     
@@ -186,9 +186,9 @@
         <pubDate>Sat, 27 Dec 2025 18:00:00 CST</pubDate>
         <title>20 books I read in 2025</title>
         <description>2025 was a year of limited certainty, and the right books helped me think more clearly about where real advantage comes from.</description>
-        <link>https://ux.ryancyoung.com/posts/2025-reading-list/</link>
+        <link>https://ryancyoung.com/posts/2025-reading-list/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/2025-reading-list/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/2025-reading-list/</guid>
     </item>
     
     
@@ -196,9 +196,9 @@
         <pubDate>Sat, 20 Dec 2025 18:00:00 CST</pubDate>
         <title>Talk to her</title>
         <description>Reflecting on a brief conversation I had with a larger-than-life personality several years ago about using conversation and creativity to cope with grief after losing a parent.</description>
-        <link>https://ux.ryancyoung.com/posts/healing-after-losing-a-partent/</link>
+        <link>https://ryancyoung.com/posts/healing-after-losing-a-partent/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/healing-after-losing-a-partent/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/healing-after-losing-a-partent/</guid>
     </item>
     
     
@@ -206,9 +206,9 @@
         <pubDate>Sat, 13 Dec 2025 18:00:00 CST</pubDate>
         <title>The hero, the witch, and the zucchini</title>
         <description>An original children’s story about a hero who loses his strength and discovers that kindness, humility, and vegetables are what make him truly strong.</description>
-        <link>https://ux.ryancyoung.com/posts/the-hero-witch-and-zucchini-story/</link>
+        <link>https://ryancyoung.com/posts/the-hero-witch-and-zucchini-story/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/the-hero-witch-and-zucchini-story/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/the-hero-witch-and-zucchini-story/</guid>
     </item>
     
     
@@ -216,9 +216,9 @@
         <pubDate>Sat, 06 Dec 2025 18:00:00 CST</pubDate>
         <title>Being big and visible</title>
         <description>With most UX work happening online across distributed teams, visibility comes from intentionally making research, design decisions, and workflows unavoidably transparent.</description>
-        <link>https://ux.ryancyoung.com/posts/big-and-visible-ux/</link>
+        <link>https://ryancyoung.com/posts/big-and-visible-ux/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/big-and-visible-ux/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/big-and-visible-ux/</guid>
     </item>
     
     
@@ -226,9 +226,9 @@
         <pubDate>Sat, 29 Nov 2025 18:00:00 CST</pubDate>
         <title>Hanging a shingle</title>
         <description>What running a garage sale says about how marketing and visibility is used to turn attention into sales.</description>
-        <link>https://ux.ryancyoung.com/posts/hanging-a-shingle/</link>
+        <link>https://ryancyoung.com/posts/hanging-a-shingle/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/hanging-a-shingle/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/hanging-a-shingle/</guid>
     </item>
     
     
@@ -236,9 +236,9 @@
         <pubDate>Sat, 22 Nov 2025 18:00:00 CST</pubDate>
         <title>A thankful look at 2025</title>
         <description>In 2025, I’m thankful for family, plus the growth and meaningful connections I made that helped this year feel steady.</description>
-        <link>https://ux.ryancyoung.com/posts/thankful-look-at-2025/</link>
+        <link>https://ryancyoung.com/posts/thankful-look-at-2025/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/thankful-look-at-2025/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/thankful-look-at-2025/</guid>
     </item>
     
     
@@ -246,9 +246,9 @@
         <pubDate>Sat, 15 Nov 2025 18:00:00 CST</pubDate>
         <title>AI helped me write this</title>
         <description>Reflecting on how using AI changes the way we perceive writing, authenticity, and human connection in our work.</description>
-        <link>https://ux.ryancyoung.com/posts/ai-helped-me-write-this/</link>
+        <link>https://ryancyoung.com/posts/ai-helped-me-write-this/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/ai-helped-me-write-this/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/ai-helped-me-write-this/</guid>
     </item>
     
     
@@ -256,9 +256,9 @@
         <pubDate>Sat, 08 Nov 2025 18:00:00 CST</pubDate>
         <title>PX? CX? UX? HCD? IDGAF!</title>
         <description>Calling UX by other names isn't strengthening our field. It weakens shared understanding of the value we bring to every organization.</description>
-        <link>https://ux.ryancyoung.com/posts/ux-identity-crisis/</link>
+        <link>https://ryancyoung.com/posts/ux-identity-crisis/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/ux-identity-crisis/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/ux-identity-crisis/</guid>
     </item>
     
     
@@ -266,9 +266,9 @@
         <pubDate>Sat, 01 Nov 2025 19:00:00 CDT</pubDate>
         <title>From child to caregiver</title>
         <description>Exploring the realities of caring for an aging parent and the moment roles reverse in ways no one prepares you for.</description>
-        <link>https://ux.ryancyoung.com/posts/from-child-to-caregiver/</link>
+        <link>https://ryancyoung.com/posts/from-child-to-caregiver/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/from-child-to-caregiver/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/from-child-to-caregiver/</guid>
     </item>
     
     
@@ -276,9 +276,9 @@
         <pubDate>Sat, 25 Oct 2025 19:00:00 CDT</pubDate>
         <title>Designing your career</title>
         <description>Why intentional career planning and self-directed growth matter more than annual reviews.</description>
-        <link>https://ux.ryancyoung.com/posts/designing-your-career/</link>
+        <link>https://ryancyoung.com/posts/designing-your-career/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/designing-your-career/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/designing-your-career/</guid>
     </item>
     
     
@@ -286,9 +286,9 @@
         <pubDate>Sat, 18 Oct 2025 19:00:00 CDT</pubDate>
         <title>The office dishwasher and visibility of system status</title>
         <description>Sleek design loses its luster when users can’t see what’s happening.</description>
-        <link>https://ux.ryancyoung.com/posts/office-dishwasher-system-status/</link>
+        <link>https://ryancyoung.com/posts/office-dishwasher-system-status/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/office-dishwasher-system-status/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/office-dishwasher-system-status/</guid>
     </item>
     
     
@@ -296,9 +296,9 @@
         <pubDate>Sat, 11 Oct 2025 19:00:00 CDT</pubDate>
         <title>Candyland journey mapping</title>
         <description>Taking cues from a child’s board game to turn messy and unpredictable user journeys into clear, shareable pictures of real-world complexity.</description>
-        <link>https://ux.ryancyoung.com/posts/candyland-journey-mapping/</link>
+        <link>https://ryancyoung.com/posts/candyland-journey-mapping/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/candyland-journey-mapping/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/candyland-journey-mapping/</guid>
     </item>
     
     
@@ -306,9 +306,9 @@
         <pubDate>Sun, 05 Oct 2025 19:00:00 CDT</pubDate>
         <title>Giving kudos shouldn't be so hard</title>
         <description>Trying to thank a great Starbucks team reveals how broken customer feedback systems can be.</description>
-        <link>https://ux.ryancyoung.com/posts/giving-kudos-should-not-be-hard/</link>
+        <link>https://ryancyoung.com/posts/giving-kudos-should-not-be-hard/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/giving-kudos-should-not-be-hard/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/giving-kudos-should-not-be-hard/</guid>
     </item>
     
     
@@ -316,9 +316,9 @@
         <pubDate>Sun, 28 Sep 2025 19:00:00 CDT</pubDate>
         <title>Parenting isn’t a KPI. Neither is good design.</title>
         <description>Parenting reminds us that progress often comes from invisible work, and why metrics don’t tell the whole story.</description>
-        <link>https://ux.ryancyoung.com/posts/parenting-is-not-a-kpi/</link>
+        <link>https://ryancyoung.com/posts/parenting-is-not-a-kpi/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/parenting-is-not-a-kpi/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/parenting-is-not-a-kpi/</guid>
     </item>
     
     
@@ -326,9 +326,9 @@
         <pubDate>Fri, 17 Feb 2023 18:00:00 CST</pubDate>
         <title>11 books I read in 2022</title>
         <description>A summary of all the books I read in 2022.</description>
-        <link>https://ux.ryancyoung.com/posts/23-02-18/</link>
+        <link>https://ryancyoung.com/posts/23-02-18/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/23-02-18/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/23-02-18/</guid>
     </item>
     
     
@@ -336,9 +336,9 @@
         <pubDate>Sat, 18 Jun 2022 19:00:00 CDT</pubDate>
         <title>Homeowner headaches and busy schedules</title>
         <description>Thoughts on homeownership, plus a few UX-related links.</description>
-        <link>https://ux.ryancyoung.com/posts/22-06-19/</link>
+        <link>https://ryancyoung.com/posts/22-06-19/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-06-19/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-06-19/</guid>
     </item>
     
     
@@ -346,9 +346,9 @@
         <pubDate>Sat, 04 Jun 2022 19:00:00 CDT</pubDate>
         <title>New opportunities ahead</title>
         <description>Thoughts about starting a new job and why getting to the point is a universal principal.</description>
-        <link>https://ux.ryancyoung.com/posts/22-06-05/</link>
+        <link>https://ryancyoung.com/posts/22-06-05/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-06-05/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-06-05/</guid>
     </item>
     
     
@@ -356,9 +356,9 @@
         <pubDate>Sun, 29 May 2022 19:00:00 CDT</pubDate>
         <title>Everyone needs a map</title>
         <description>Thoughts about why you can't dive right into the fun part of a project.</description>
-        <link>https://ux.ryancyoung.com/posts/22-05-30/</link>
+        <link>https://ryancyoung.com/posts/22-05-30/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-05-30/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-05-30/</guid>
     </item>
     
     
@@ -366,9 +366,9 @@
         <pubDate>Sat, 14 May 2022 19:00:00 CDT</pubDate>
         <title>Welcome to UX Story Island</title>
         <description>Thoughts on new user research at work and how prototypes tell stories.</description>
-        <link>https://ux.ryancyoung.com/posts/22-05-15/</link>
+        <link>https://ryancyoung.com/posts/22-05-15/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-05-15/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-05-15/</guid>
     </item>
     
     
@@ -376,9 +376,9 @@
         <pubDate>Sat, 07 May 2022 19:00:00 CDT</pubDate>
         <title>In service of the who</title>
         <description>Thoughts about character archetypes and relatable, primal problems in storytelling.</description>
-        <link>https://ux.ryancyoung.com/posts/22-05-08/</link>
+        <link>https://ryancyoung.com/posts/22-05-08/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-05-08/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-05-08/</guid>
     </item>
     
     
@@ -386,9 +386,9 @@
         <pubDate>Sat, 30 Apr 2022 19:00:00 CDT</pubDate>
         <title>Screenwriting and UX</title>
         <description>Ended up rewriting this post because I forgot there were so many great nuggets from the new book I am reading!</description>
-        <link>https://ux.ryancyoung.com/posts/22-05-01/</link>
+        <link>https://ryancyoung.com/posts/22-05-01/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-05-01/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-05-01/</guid>
     </item>
     
     
@@ -396,9 +396,9 @@
         <pubDate>Sat, 23 Apr 2022 19:00:00 CDT</pubDate>
         <title>Making up for lost time</title>
         <description>Missed posting last week and late posting this week, but I finished a book and briefly recap.</description>
-        <link>https://ux.ryancyoung.com/posts/22-04-24/</link>
+        <link>https://ryancyoung.com/posts/22-04-24/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-04-24/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-04-24/</guid>
     </item>
     
     
@@ -406,9 +406,9 @@
         <pubDate>Fri, 08 Apr 2022 19:00:00 CDT</pubDate>
         <title>What are Week Notes?</title>
         <description>Week notes will be my chance to collect my thoughts about many different topics that I dabble in for my job as a UX designer.</description>
-        <link>https://ux.ryancyoung.com/posts/22-04-09/</link>
+        <link>https://ryancyoung.com/posts/22-04-09/</link>
         <dc:creator>Ryan Young</dc:creator>
-        <guid isPermaLink="true">https://ux.ryancyoung.com/posts/22-04-09/</guid>
+        <guid isPermaLink="true">https://ryancyoung.com/posts/22-04-09/</guid>
     </item>
     </channel>
 </rss>

@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /bore-planning-embedded-app
 Noindex: /bore-planning-embedded-app
 
-Sitemap: https://ux.ryancyoung.com/sitemap.xml
+Sitemap: https://ryancyoung.com/sitemap.xml

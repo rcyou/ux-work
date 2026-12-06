@@ -5,7 +5,7 @@ const pluginRss = require("@11ty/eleventy-plugin-rss");
 
 
 module.exports = function(eleventyConfig) {
-  eleventyConfig.addGlobalData("rootURL", "https://ux.ryancyoung.com");
+  eleventyConfig.addGlobalData("rootURL", "https://ryancyoung.com");
   eleventyConfig.setInputDirectory("src");
   eleventyConfig.setOutputDirectory("docs");
   eleventyConfig.addPlugin(pluginRss);
